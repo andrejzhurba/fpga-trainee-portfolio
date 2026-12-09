@@ -46,7 +46,7 @@ flowchart LR
 
 ## Run locally
 
-On Ubuntu/Linux with Python 3.10+ (validated here with Python 3.13):
+On Ubuntu/Linux with Python 3.11+ (validated here with Python 3.13):
 
 ```bash
 bash scripts/setup.sh
