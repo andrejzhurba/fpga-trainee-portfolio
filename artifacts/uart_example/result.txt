@@ -1,0 +1,6 @@
+UART example — actual RTL simulation
+Clock: 50 MHz; baud: 115207.37; format: 8N1
+PC -> RTL: Hello FPGA!
+RTL -> PC: Hello FPGA!
+Bytes: 11; framing errors: 0; FIFO overflows: 0
+PASS: transmitted and independently decoded byte streams match.

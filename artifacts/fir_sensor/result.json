@@ -1,0 +1,24 @@
+{
+  "scope": "Synthetic sensor-signal model processed by verified RTL; no ADC or FPGA board",
+  "model_sample_rate_hz": 4000,
+  "useful_frequency_hz": 100,
+  "interference_frequency_hz": 1400,
+  "verified_samples": 256,
+  "measured_samples": 224,
+  "discarded_startup_samples": 32,
+  "method": "Least-squares sine/cosine fit at both known frequencies plus DC",
+  "useful_attenuation_db": 0.08035254580747331,
+  "interference_attenuation_db": 20.57885994889262,
+  "input_amplitudes_q15_counts": [
+    9999.996036291213,
+    6000.075896763455
+  ],
+  "output_amplitudes_q15_counts": [
+    9907.913367679801,
+    561.3241746933737
+  ],
+  "bit_exact_match": true,
+  "acceptance": "PASS",
+  "trace_sha256": "8afd1e909298ea151ba1dc5e6681553404c42eb41d349785ed1937ee91a1dc45",
+  "rtl_sha256": "6a605a85cd49d0d22b471cd43524b555a50ff5cf0ce3948f97c01d0932a1aa18"
+}

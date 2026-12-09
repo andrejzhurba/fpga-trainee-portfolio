@@ -1,0 +1,49 @@
+{
+  "simulator": "icarus",
+  "source_sha256": {
+    "projects/01_uart_fifo/rtl/sync_fifo.v": "60da5d39eeb0fa68c5d6e496f42e40dfc7d971dad8aefeda69076f2165b5a8ac",
+    "projects/01_uart_fifo/rtl/uart_echo.v": "50fb186c505acf99ce311ce08ee1b3364614a63d5b3a200508e5b1bc9d22a2ff",
+    "projects/01_uart_fifo/rtl/uart_rx.v": "0d2a4e68646ec84b14135b2c7a8da5ec3ba235df8912d206a4df17dfc4834cb5",
+    "projects/01_uart_fifo/rtl/uart_tx.v": "0bf87b736a0a55b4d85ceacb2a849ecae08f63c46e4357b1fe8c553dbe15aa8c",
+    "projects/02_fir_stream/rtl/fir_stream.sv": "6a605a85cd49d0d22b471cd43524b555a50ff5cf0ce3948f97c01d0932a1aa18",
+    "projects/03_axi_stream_stats/rtl/axi_stream_stats.sv": "4b7b88e1c618113fd02da14af9e95efd26c00b18332e251d5f06c0bc5e9de7d3",
+    "tests/common.py": "d27941a4dbdf91d10ef04bca2fd6314d0ea6dbc3a987f670928ee1fbda00b61f",
+    "tests/test_axi.py": "526a2cfe36e52064fe6572bfcbc90142396912b6a83bb27f5839d6da25c98360",
+    "tests/test_fifo.py": "aa163b2c90b87fe092fad8403e8e5704a39398d73aa21c5051da852da3efc963",
+    "tests/test_fir.py": "e58cc36d648a96ae7674152d25c316099fd98ac8799b0e69b25c0d7eba51060f",
+    "tests/test_uart.py": "d066db75dc6a6953c5da5ffb825d859e9f5c44d7d1286f7eb02065d652ba070f"
+  },
+  "cases": [
+    {
+      "name": "fifo",
+      "tests": 1,
+      "failed": []
+    },
+    {
+      "name": "fifo_depth1",
+      "tests": 1,
+      "failed": []
+    },
+    {
+      "name": "uart",
+      "tests": 2,
+      "failed": []
+    },
+    {
+      "name": "uart_odd_divider",
+      "tests": 2,
+      "failed": []
+    },
+    {
+      "name": "fir",
+      "tests": 2,
+      "failed": []
+    },
+    {
+      "name": "axi",
+      "tests": 2,
+      "failed": []
+    }
+  ],
+  "passed": 10
+}

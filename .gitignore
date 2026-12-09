@@ -1,0 +1,11 @@
+.venv/
+.tools/
+build/
+__pycache__/
+.pytest_cache/
+*.vcd
+*.fst
+*.pyc
+/application/
+/deliverables/
+/docs/recruiter_reply_uk.md

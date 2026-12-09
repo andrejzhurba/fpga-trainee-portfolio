@@ -1,0 +1,22 @@
+{
+  "scope": "Actual RTL simulation; no physical FPGA board",
+  "input": "Hello FPGA!",
+  "output": "Hello FPGA!",
+  "input_hex": "48 65 6c 6c 6f 20 46 50 47 41 21",
+  "output_hex": "48 65 6c 6c 6f 20 46 50 47 41 21",
+  "clock_hz": 50000000,
+  "clocks_per_bit": 434,
+  "baud": 115207.3732718894,
+  "format": "8N1",
+  "received_bytes": 11,
+  "frame_errors": 0,
+  "overflows": 0,
+  "status": "PASS",
+  "source_sha256": {
+    "projects/01_uart_fifo/rtl/sync_fifo.v": "60da5d39eeb0fa68c5d6e496f42e40dfc7d971dad8aefeda69076f2165b5a8ac",
+    "projects/01_uart_fifo/rtl/uart_echo.v": "50fb186c505acf99ce311ce08ee1b3364614a63d5b3a200508e5b1bc9d22a2ff",
+    "projects/01_uart_fifo/rtl/uart_rx.v": "0d2a4e68646ec84b14135b2c7a8da5ec3ba235df8912d206a4df17dfc4834cb5",
+    "projects/01_uart_fifo/rtl/uart_tx.v": "0bf87b736a0a55b4d85ceacb2a849ecae08f63c46e4357b1fe8c553dbe15aa8c",
+    "examples/uart_ascii/test_ascii.py": "bf5ab5d9af86d8475d8be3c8d10e959b6098ce0dfa0a87f7be7719bbea69269b"
+  }
+}

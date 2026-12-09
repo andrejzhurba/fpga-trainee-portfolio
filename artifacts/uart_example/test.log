@@ -1,0 +1,16 @@
+Log message construction failed: (error code) -1
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261209
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from <workspace>/.venv/lib/python3.13/site-packages/cocotb
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test_ascii.hello_fpga_roundtrip (1/1)
+1085182.00ns INFO     cocotb.regression                  test_ascii.hello_fpga_roundtrip passed
+1085182.00ns INFO     cocotb.regression                  *****************************************************************************************
+                                                         ** TEST                             STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                         *****************************************************************************************
+                                                         ** test_ascii.hello_fpga_roundtrip   PASS     1085182.00           1.41     770420.98  **
+                                                         *****************************************************************************************
+                                                         ** TESTS=1 PASS=1 FAIL=0 SKIP=0               1085182.00           1.41     770086.90  **
+                                                         *****************************************************************************************
+VCD info: dumpfile uart_ascii.vcd opened for output.
